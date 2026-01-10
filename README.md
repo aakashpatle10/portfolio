@@ -84,18 +84,11 @@ fronn/
 
 ### Installation
 
-1. **Navigate to project directory:**
-   ```bash
-   cd c:\Users\aakas\OneDrive\Desktop\port\fronn
-   ```
-
-2. **Start development server:**
+ **Start development server:**
    ```bash
    npm run dev
    ```
 
-3. **Open browser:**
-   Navigate to `http://localhost:5173`
 
 ### Available Scripts
 
@@ -358,5 +351,3 @@ Personal portfolio project © 2026 Aakash Kumar Patle
 - **Vite** for blazing fast development experience
 
 ---
-
-**Built with ❤️ by Aakash Kumar Patle**

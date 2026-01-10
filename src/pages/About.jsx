@@ -31,7 +31,6 @@ const About = () => {
           initial="hidden"
           animate="visible"
         >
-          {/* Section Header */}
           <motion.div variants={itemVariants} className="mb-12">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
               About <span className="text-primary">Me</span>
@@ -39,7 +38,6 @@ const About = () => {
             <div className="h-1 w-20 bg-gradient-to-r from-primary to-cyan-300 rounded-full" />
           </motion.div>
 
-          {/* About Content */}
           <motion.div variants={itemVariants} className="space-y-6">
             {profile.about.split('\n\n').map((paragraph, index) => (
               <motion.p
@@ -52,7 +50,6 @@ const About = () => {
             ))}
           </motion.div>
 
-          {/* Key Highlights */}
           <motion.div variants={itemVariants} className="mt-12 grid sm:grid-cols-2 gap-6">
             {[
               { label: 'MERN Stack Foundation', value: '✓' },
@@ -77,7 +74,6 @@ const About = () => {
             ))}
           </motion.div>
 
-          {/* Professional Statement */}
           <motion.div
             variants={itemVariants}
             className="mt-12 bg-gradient-to-r from-primary/10 to-cyan-600/10 border border-primary/20 rounded-lg p-8"

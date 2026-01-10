@@ -70,7 +70,6 @@ const Skills = () => {
   return (
     <div className="min-h-screen flex flex-col justify-center py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -86,7 +85,6 @@ const Skills = () => {
           </p>
         </motion.div>
 
-        {/* Skills Grid */}
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -99,13 +97,11 @@ const Skills = () => {
               variants={categoryVariants}
               className="bg-dark-card border border-gray-800 rounded-xl p-8 hover:border-primary/30 transition-all duration-300"
             >
-              {/* Category Title */}
               <h2 className="text-2xl font-bold text-primary mb-6 flex items-center gap-2">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                 {category}
               </h2>
 
-              {/* Skills */}
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {skillList.map((skill, index) => {
                   const IconComponent = iconMap[skill.icon];

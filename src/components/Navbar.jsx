@@ -22,7 +22,6 @@ const Navbar = () => {
         const handleScroll = () => {
             setScrolled(window.scrollY > 50);
 
-            // Determine active section
             const sections = navLinks.map(link => document.getElementById(link.id));
             const scrollPosition = window.scrollY + 100;
 
@@ -50,13 +49,11 @@ const Navbar = () => {
             }`}>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-16 md:h-20">
-                    {/* Logo */}
                     <button onClick={() => scrollToSection('home')} className="text-xl md:text-2xl font-bold">
                         <span className="text-white">Aakash</span>
                         <span className="text-primary">.</span>
                     </button>
 
-                    {/* Desktop Navigation */}
                     <div className="hidden md:flex items-center space-x-6">
                         <div className="flex items-center space-x-1">
                             {navLinks.map((link) => (
@@ -77,7 +74,6 @@ const Navbar = () => {
                             ))}
                         </div>
 
-                        {/* Social Icons (New) */}
                         <div className="flex items-center space-x-4 pl-6 border-l border-gray-700">
                             <a
                                 href={profile.linkedin}
@@ -98,9 +94,7 @@ const Navbar = () => {
                         </div>
                     </div>
 
-                    {/* Mobile menu button */}
                     <div className="flex items-center gap-4 md:hidden">
-                        {/* Mobile Socials */}
                         <div className="flex items-center space-x-3 mr-2">
                             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-primary">
                                 <SiLinkedin size={18} />
@@ -121,7 +115,6 @@ const Navbar = () => {
                 </div>
             </div>
 
-            {/* Mobile Navigation */}
             <AnimatePresence>
                 {isOpen && (
                     <motion.div

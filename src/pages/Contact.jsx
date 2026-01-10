@@ -20,7 +20,6 @@ const Contact = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        // Frontend only - no actual submission
         alert('Thank you for your message! This is a demo form.');
         setFormData({ name: '', email: '', message: '' });
     };
@@ -69,7 +68,6 @@ const Contact = () => {
     return (
         <div className="min-h-screen flex flex-col justify-center py-20">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                {/* Header */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -86,7 +84,6 @@ const Contact = () => {
                 </motion.div>
 
                 <div className="grid lg:grid-cols-2 gap-12">
-                    {/* Contact Form */}
                     <motion.div
                         variants={containerVariants}
                         initial="hidden"
@@ -95,7 +92,6 @@ const Contact = () => {
                         <motion.div variants={itemVariants} className="bg-dark-card border border-gray-800 rounded-2xl p-8">
                             <h2 className="text-2xl font-bold mb-6">Send a Message</h2>
                             <form onSubmit={handleSubmit} className="space-y-6">
-                                {/* Name Input */}
                                 <div>
                                     <label htmlFor="name" className="block text-sm font-medium text-gray-300 mb-2">
                                         Your Name
@@ -115,7 +111,6 @@ const Contact = () => {
                                     </div>
                                 </div>
 
-                                {/* Email Input */}
                                 <div>
                                     <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-2">
                                         Your Email
@@ -135,7 +130,6 @@ const Contact = () => {
                                     </div>
                                 </div>
 
-                                {/* Message Input */}
                                 <div>
                                     <label htmlFor="message" className="block text-sm font-medium text-gray-300 mb-2">
                                         Your Message
@@ -155,7 +149,6 @@ const Contact = () => {
                                     </div>
                                 </div>
 
-                                {/* Submit Button */}
                                 <button
                                     type="submit"
                                     className="w-full bg-primary hover:bg-primary/90 text-dark-bg font-semibold py-4 rounded-lg transition-all duration-300 shadow-lg shadow-primary/20 hover:shadow-primary/40"
@@ -166,14 +159,12 @@ const Contact = () => {
                         </motion.div>
                     </motion.div>
 
-                    {/* Contact Info & Social Links */}
                     <motion.div
                         variants={containerVariants}
                         initial="hidden"
                         animate="visible"
                         className="space-y-8"
                     >
-                        {/* Contact Info */}
                         <motion.div variants={itemVariants} className="bg-dark-card border border-gray-800 rounded-2xl p-8">
                             <h2 className="text-2xl font-bold mb-6">Contact Information</h2>
                             <div className="space-y-4">
@@ -191,7 +182,6 @@ const Contact = () => {
                             </div>
                         </motion.div>
 
-                        {/* Social Links */}
                         <motion.div variants={itemVariants} className="bg-dark-card border border-gray-800 rounded-2xl p-8">
                             <h2 className="text-2xl font-bold mb-6">Connect With Me</h2>
                             <div className="space-y-4">

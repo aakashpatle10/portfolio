@@ -27,7 +27,6 @@ const Experience = () => {
     return (
         <div className="min-h-screen flex flex-col justify-center py-20">
             <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                {/* Header */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -43,14 +42,12 @@ const Experience = () => {
                     </p>
                 </motion.div>
 
-                {/* Timeline */}
                 <motion.div
                     variants={containerVariants}
                     initial="hidden"
                     animate="visible"
                     className="relative"
                 >
-                    {/* Timeline Line */}
                     <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-cyan-600 to-transparent transform -translate-x-1/2" />
 
                     {experience.map((exp, index) => (
@@ -61,30 +58,24 @@ const Experience = () => {
                                 }`}
                         >
                             <div className={`flex items-center gap-4 mb-4 ${index % 2 === 0 ? 'md:flex-row-reverse md:text-right' : ''}`}>
-                                {/* Timeline Dot */}
                                 <div className="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-dark-card border-4 border-primary rounded-full items-center justify-center z-10">
                                     <HiBriefcase className="text-primary text-xl" />
                                 </div>
 
                                 <div className={`flex-1 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'}`}>
-                                    {/* Card */}
                                     <div className="bg-dark-card border border-gray-800 rounded-xl p-6 md:p-8 hover:border-primary/50 transition-all duration-300 group">
-                                        {/* Duration Badge */}
                                         <div className={`inline-block bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-medium mb-4 ${index % 2 === 0 ? 'md:float-right md:ml-4' : ''}`}>
                                             {exp.duration}
                                         </div>
 
-                                        {/* Role */}
                                         <h2 className="text-2xl font-bold mb-2 group-hover:text-primary transition-colors">
                                             {exp.role}
                                         </h2>
 
-                                        {/* Company */}
                                         <h3 className="text-xl text-gray-400 mb-6 font-medium">
                                             {exp.company}
                                         </h3>
 
-                                        {/* Achievements */}
                                         <ul className="space-y-3">
                                             {exp.achievements.map((achievement, idx) => (
                                                 <li key={idx} className="flex items-start gap-3 text-gray-300">

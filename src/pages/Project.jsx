@@ -27,7 +27,6 @@ const Projects = () => {
   return (
     <div className="min-h-screen flex flex-col justify-center py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -43,7 +42,6 @@ const Projects = () => {
           </p>
         </motion.div>
 
-        {/* Projects Grid */}
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -57,7 +55,6 @@ const Projects = () => {
               className="bg-dark-card border border-gray-800 rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300 group"
             >
               <div className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8`}>
-                {/* Project Image */}
                 <div className="lg:w-1/2 relative overflow-hidden bg-dark-bg">
                   <a
                     href={project.liveLink}
@@ -78,19 +75,15 @@ const Projects = () => {
                   </a>
                 </div>
 
-                {/* Project Details */}
                 <div className="lg:w-1/2 p-8 lg:p-10 flex flex-col justify-center">
-                  {/* Title */}
                   <h2 className="text-2xl md:text-3xl font-bold mb-4 group-hover:text-primary transition-colors">
                     {project.title}
                   </h2>
 
-                  {/* Description */}
                   <p className="text-gray-400 text-lg mb-6 leading-relaxed">
                     {project.description}
                   </p>
 
-                  {/* Tech Stack */}
                   <div className="mb-6">
                     <h3 className="text-sm font-semibold text-primary mb-3">Tech Stack</h3>
                     <div className="flex flex-wrap gap-2">
@@ -105,7 +98,6 @@ const Projects = () => {
                     </div>
                   </div>
 
-                  {/* Highlights */}
                   <div className="mb-6">
                     <h3 className="text-sm font-semibold text-primary mb-3">Key Highlights</h3>
                     <ul className="space-y-2">
@@ -118,7 +110,6 @@ const Projects = () => {
                     </ul>
                   </div>
 
-                  {/* Live Link Button */}
                   <a
                     href={project.liveLink}
                     target="_blank"
